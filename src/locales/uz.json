@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "menu": "Menyu",
+    "services": "Xizmatlar",
+    "offers": "Takliflar",
+    "orderNow": "Buyurtma berish"
+  },
+  "hero": {
+    "badge": "Eng yaxshi taom yetkazish xizmati",
+    "title": "Mazali",
+    "titleHighlight": "Taomlar",
+    "titleEnd": "Dunyosiga Sho'ng'ing",
+    "subtitle": "Har bir luqma o'zida oshpazlik san'ati va ehtirosli mehnatni mujassam etgan hikoyani namoyon etadi",
+    "orderNow": "Hozir buyurtma bering",
+    "watchVideo": "Videoni ko'ring"
+  },
+  "categories": {
+    "title": "Mashhur Kategoriyalar",
+    "mainDish": "Asosiy Taom",
+    "mainDishCount": "86 ta taom",
+    "breakfast": "Nonushta",
+    "breakfastCount": "12 ta taom",
+    "dessert": "Desert",
+    "dessertCount": "148 ta taom",
+    "browseAll": "Hammasini ko'rish",
+    "browseAllCount": "255 ta taom"
+  },
+  "dishes": {
+    "title": "Menyumizdagi",
+    "titleHighlight": "Ajoyib Taomlar",
+    "special": "Maxsus Taomlar",
+    "fattoush": "Fattoush salati",
+    "fattoushDesc": "Mazali va yangi salat",
+    "vegetable": "Sabzavotli salat",
+    "vegetableDesc": "Sog'lom va to'yimli",
+    "eggVeg": "Tuxum va sabzavot salati",
+    "eggVegDesc": "Protein va vitaminlarga boy",
+    "addToCart": "Savatchaga qo'shish"
+  },
+  "testimonials": {
+    "badge": "Mijozlar Fikrlari",
+    "title": "Mijozlarimiz Nima Deydi",
+    "quote": "Kecha tushlikda Foodi taomlarini tatib ko'rdim va men bu tajribadan hayratda qoldim. E'tibor va xizmat ko'rsatish darajasi nihoyatda yuqori edi!",
+    "author": "Mijoz Fikri",
+    "reviewCount": "17.5k (Sharhlar)",
+    "rating": "4.9"
+  },
+  "services": {
+    "badge": "Bizning Hikoyamiz va Xizmatlarimiz",
+    "title": "Bizning Oshpazlik",
+    "titleHighlight": "Sayohatimiz va Xizmatlarimiz",
+    "desc": "Ehtiros va maqsad bilan boshlanib, oshpazlik san'atini xilma-xillikda taklif qiladigan afsonaviy restoran bo'lishga intilgan yo'lda oldinga boramiz.",
+    "explore": "Ko'proq bilish",
+    "catering": "Katering",
+    "cateringDesc": "Delicious buffet catering",
+    "fastDelivery": "Tez yetkazib berish",
+    "fastDeliveryDesc": "Tez va ishonchli yetkazib berish",
+    "onlineOrder": "Onlayn buyurtma",
+    "onlineOrderDesc": "Qulay onlayn buyurtma tizimi",
+    "giftCards": "Sovg'a kartalari",
+    "giftCardsDesc": "Azizlaringizga sovg'a qiling"
+  },
+  "footer": {
+    "desc": "Biz oshpazlik san'atini qo'llab-quvvatlaymiz va afsonaviy xizmat ko'rsatish bilan mehmonlarni quvontirish bizning asosiy vazifamizdir.",
+    "usefulLinks": "Foydali havolalar",
+    "mainMenu": "Asosiy Menyu",
+    "contact": "Aloqa",
+    "about": "Biz haqimizda",
+    "events": "Tadbirlar",
+    "blog": "Blog",
+    "faq": "Ko'p so'raladigan savollar",
+    "offers": "Takliflar",
+    "reservations": "Bron qilish",
+    "copyright": "Mualliflik huquqi © 2024 Foodi. Barcha huquqlar himoyalangan."
+  }
+}

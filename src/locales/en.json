@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "services": "Services",
+    "offers": "Offers",
+    "orderNow": "Order Now"
+  },
+  "hero": {
+    "badge": "Best Food Delivery Service",
+    "title": "Dive into Delights of",
+    "titleHighlight": "Delectable Food",
+    "titleEnd": "",
+    "subtitle": "Where Each Plate Meets a Story of Culinary Mastery and Passionate Craftsmanship",
+    "orderNow": "Order Now",
+    "watchVideo": "Watch Video"
+  },
+  "categories": {
+    "title": "Popular Categories",
+    "mainDish": "Main Dish",
+    "mainDishCount": "86 dishes",
+    "breakfast": "Break Fast",
+    "breakfastCount": "12 items",
+    "dessert": "Dessert",
+    "dessertCount": "148 items",
+    "browseAll": "Browse All",
+    "browseAllCount": "255 items"
+  },
+  "dishes": {
+    "title": "Standout Dishes",
+    "titleHighlight": "From Our Menu",
+    "special": "Special Dishes",
+    "fattoush": "Fattoush salad",
+    "fattoushDesc": "Description of the item",
+    "vegetable": "Vegetable salad",
+    "vegetableDesc": "Description of the item",
+    "eggVeg": "Egg vegi salad",
+    "eggVegDesc": "Description of the item",
+    "addToCart": "Add to Cart"
+  },
+  "testimonials": {
+    "badge": "Testimonials",
+    "title": "What Our Customers Say About Us",
+    "quote": "I had the pleasure of dining at Foodi last night, and I'm still raving about the experience! The attention to detail in presentation and service was impeccable!",
+    "author": "Customer Feedback",
+    "reviewCount": "17.5k (Reviews)",
+    "rating": "4.9"
+  },
+  "services": {
+    "badge": "Our Story & Services",
+    "title": "Our Culinary Journey",
+    "titleHighlight": "And Services",
+    "desc": "Rooted in passion, we curate an unforgettable dining experience and offer exceptional services, building culinary artistry with warm hospitality.",
+    "explore": "Explore",
+    "catering": "Catering",
+    "cateringDesc": "Delicious buffet catering",
+    "fastDelivery": "Fast Delivery",
+    "fastDeliveryDesc": "Fast and reliable delivery",
+    "onlineOrder": "Online Ordering",
+    "onlineOrderDesc": "Easy online order system",
+    "giftCards": "Gift Cards",
+    "giftCardsDesc": "Gift your loved ones"
+  },
+  "footer": {
+    "desc": "We support the culinary arts and serving legendary hospitality to our guests is our primary mission.",
+    "usefulLinks": "Useful Links",
+    "mainMenu": "Main Menu",
+    "contact": "Contact Us",
+    "about": "About Us",
+    "events": "Events",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "offers": "Offers",
+    "reservations": "Reservation",
+    "copyright": "Copyright © 2024 Foodi. All rights reserved."
+  }
+}
